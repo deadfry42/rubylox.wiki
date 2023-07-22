@@ -1,4 +1,4 @@
-# Welcome to the rubylox wiki!
+# Welcome to the rubylox Official wiki!
 
 ## As of now, the game is highly incomplete.
 This means the Wiki will be too. When the game is in a playable state (or basically finished) (which hopefully should be soon) and until then, this wiki will be pretty barren.
