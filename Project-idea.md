@@ -1,0 +1,9 @@
+# How did I come around to making this project?
+Now, this is quite a weird thing to cover, but I'm bored, lets do it.
+
+For some context, before I tell the 'story', you need to understand that recently I haven't really been developing for Roblox. I kinda stopped working on it because of the bad engine, lack of motivation and lots of unfair things about the platform.
+
+I once joined a voice call with a friend who spontaneously decided to start making a Roblox game.
+Immediately, I set myself as an authority to him (i don't know why I do this) and I helped him with a few elements of his game. During this time, I started to remember why I stopped working on Roblox games, and a big reason was the kind of lack-luster engine (mostly 2D) and at the time, I had recently gotten into Pokemon for the GBA.
+My most recent game that I bought at the time was Ruby, but also Emerald (which not really, I burrowed it from a friend). I thought from out of no where that I should test my skills at Roblox and try to make a 2D game (Emerald) in the Roblox engine. But why is the game now based on Ruby and not Emerald? Animations. The Pokemon Animations. You know what I mean.
+I do remember making a Pokemon animations testing game, which I made a whole other language for (reminiscent of x86 assembly), but at the time, I did not consider it an option due to the tweening and my animation ability being sub par. Instead, I sat on the idea for a good day or two, and then I realised that I could simply not do the animations and instead do Pokemon Ruby. Perfect, as I have the game for my own. I immediately started work on the game. This is the weird but true origin story of this project.
