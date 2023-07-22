@@ -1,0 +1,1 @@
+Rubylox wiki is (as of now) incomplete due to the current state of the game.
