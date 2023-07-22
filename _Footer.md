@@ -1,1 +1,1 @@
-Rubylox wiki is (as of now) incomplete due to the current state of the game.
+Rubylox wiki is (as of now) incomplete due to the current state of the game. Read more about this on the home page
