@@ -31,6 +31,7 @@ Some of these functions are used in gameEngine.lua, but also in main.lua
 
 ## Game Engine
 This engine has more complex rendering. This includes things like text boxes and text itself, and it will include more as time goes on and the engines will be able to do more and more things.
+
 The functions in this engine are:
 * `drawText()` - draws text
 * `drawScrollingText()` - draws text that has a time delay between rendering each letter
@@ -39,5 +40,19 @@ The functions in this engine are:
 
 ## Saving Engine
 This engine as of now only supports pulling from save data, save data of which doesn't exist yet. I've tested it by adding some dummy save data and it works, but as of now it is resorting to default values. There are only 2 functions, and both are used in the code.
-* `checkForSave()` - checks if a save exists by checking for the save folder, the save children amount, and the trainer data children amount.
+
+I plan to make functions to actually save data, but as of now it is not. The actual saving and loading will be offloaded to a server script, which will use `datastore` to save data. The save function I plan to add would actually just add data to a folder in the player (which would be loaded by aforementioned server script) and when the player leaves, it is stored in datastore. This would result in the same as the actual game, but it just sends less request to Roblox's servers, which would prevent rate limiting and such.
+
+The functions in this engine are:
+* `checkForSave()` - checks if a save exists by checking for the save folder, the save children amount, and the trainer data children amount. Returns a boolean.
 * `pullFromSaveData()` - pulls a value from save data, and if it does not exist, it will resort to a value that the function requires. If that resort value is not given, it defaults to '0'.
+
+## Input Engine
+This is one of the more interesting engines. Sure, UserInputService is useful in which it works, putting a whole bunch of those into the main script is not practical, considering that if you disconnect a rbxsignal, and reconnect it, it runs twice. My solution was to offload all inputs to another engine, which would still use UserInputService, but instead it would put functions into a table and when a button is pressed it would check all of the functions it needs to run when a certain button is pressed, and then runs it. This is a perfect solution and it looks clean in the code.
+
+The functions in this engine are:
+* `assignKeyToFunc()` - add a function to the function look up table under an id and a key.
+* `wipeFuncsInKey()` - removes all functions in a certain key.
+* `wipeFuncByIdInKey()` - removes a certain function in a certain key.
+* `wipeAllFuncs()` - removes all functions in the function look up table
+* `isKeyDown()` - checks for a key being down. Yes, I know UIS:IsKeyDown() exists (and this function uses it) but if I'm using an input engine, I might as well add it here, just to make it look consistent.
