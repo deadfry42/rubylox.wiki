@@ -1,0 +1,4 @@
+# Function References
+Function references are a way for text boxes to execute code, which is used to make events occur during dialogue (eg. sending out azuril at the end of Prof. Birch's speech). Function references are usually inside of text, and looks like this: `func(sendoutazuril)`. The text engine will spot the `func` part in the letter entry and search for the module script that is referenced in the `func()` entry, which in this example, it would be `sendoutazuril`.
+
+The reason I didn't make the code run straight from the text with `loadstring()` is because `loadstring()` does not work on the client side, and doing it on the server side would make it a little goofy. It would also make ACE possible, even if it would be very hard to add entries to the text. 
