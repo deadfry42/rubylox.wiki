@@ -32,5 +32,12 @@ Some of these functions are used in gameEngine.lua, but also in main.lua
 ## Game Engine
 This engine has more complex rendering. This includes things like text boxes and text itself, and it will include more as time goes on and the engines will be able to do more and more things.
 The functions in this engine are:
-* ``
-* ``
+* `drawText()` - draws text
+* `drawScrollingText()` - draws text that has a time delay between rendering each letter
+* `createMenuBox()` - creates a menu box with a specific text box image
+* `dialogueBox()` - creates a dialogue box with text which wipes all inputs and focuses on the txtbox
+
+## Saving Engine
+This engine as of now only supports pulling from save data, save data of which doesn't exist yet. I've tested it by adding some dummy save data and it works, but as of now it is resorting to default values. There are only 2 functions, and both are used in the code.
+* `checkForSave()` - checks if a save exists by checking for the save folder, the save children amount, and the trainer data children amount.
+* `pullFromSaveData()` - pulls a value from save data, and if it does not exist, it will resort to a value that the function requires. If that resort value is not given, it defaults to '0'.
