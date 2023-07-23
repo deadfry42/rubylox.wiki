@@ -14,6 +14,23 @@ The next sections will explain exactly what each engine does, with extra details
 ## Rendering Engine
 This engine contains functions for the basic things, like drawing an image, drawing a "mask" image, playing sound effects (I might make another engine to do w/ sound) and tweening opacity, colours & position.
 The functions in this engine are:
-* `clearGraphics()`
-* `clearGraphics()`
-* `clearGraphics()`
+* `clearGraphics()` - remove all currently loaded assets
+* `genericColourTween()` - tweens the colour of an object
+* `genericPosTween()` - tweens the position of an object
+* `genericOpacityTween()` - tweens the opacity of an object
+* `batchGenericOpacityTween()` - tweens the opacity of multiple objects
+* `playSFX()` - plays a specified sound effect (from the sfx folder)
+* `renderImg()` - renders an image
+* `renderMaskImg()` - renders a frame with an image inside - useful for "masking"
+* `renderImgInBounds()` - renders an image within a certain rectangle - sprite sheets
+* `batchRenderFromSameLinkInBounds()` - renders multiple images within different rectangles - sprite sheets
+* `createElemFromBatchImgs()` - create a frame from multiple images
+* `drawHighlightBox()` - draws a white box that is half transparent (0.5)
+
+Some of these functions are used in gameEngine.lua, but also in main.lua
+
+## Game Engine
+This engine has more complex rendering. This includes things like text boxes and text itself, and it will include more as time goes on and the engines will be able to do more and more things.
+The functions in this engine are:
+* ``
+* ``
