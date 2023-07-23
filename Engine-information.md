@@ -5,6 +5,7 @@ As of writing, there are 4 engines (may change):
 * Rendering Engine (Basic Rendering & tweening & sounds for some reason)
 * Game Engine (More complex rendering of more complex things)
 * Saving Engine (Everything to do with save data, but not saving the data. Just pulling data from the save file)
+* Scene Engine (Swapping from one screen to another, eg. title screen to menu screen)
 * Input Engine (Everything to do with inputs)
 
 Now, some certain engines may look redundant, like the Input Engine, but they are there for a reason.
@@ -46,6 +47,14 @@ I plan to make functions to actually save data, but as of now it is not. The act
 The functions in this engine are:
 * `checkForSave()` - checks if a save exists by checking for the save folder, the save children amount, and the trainer data children amount. Returns a boolean.
 * `pullFromSaveData()` - pulls a value from save data, and if it does not exist, it will resort to a value that the function requires. If that resort value is not given, it defaults to '0'.
+
+## Scene Engine
+This engine is used to swap from one screen to another (eg. from the title screen to the menu screen) and it is used to start the game. Once the game boots, it runs `scenes.openscene(PreGame.CreditsBoot)` and brings you to the credits, and then it "plays" the first cutscene and lets you skip to the title screen, but also can lead to the second one and so on and so on.
+
+My point is that this engine is necessary to load the different sections of the game.
+
+The functions in this engine are:
+* `openscene()` - swap from one scene to another. Does not clear anything, this has to be done by the scene that is calling the function.
 
 ## Input Engine
 This is one of the more interesting engines. Sure, UserInputService is useful in which it works, putting a whole bunch of those into the main script is not practical, considering that if you disconnect a rbxsignal, and reconnect it, it runs twice. My solution was to offload all inputs to another engine, which would still use UserInputService, but instead it would put functions into a table and when a button is pressed it would check all of the functions it needs to run when a certain button is pressed, and then runs it. This is a perfect solution and it looks clean in the code.
