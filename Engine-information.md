@@ -21,6 +21,7 @@ The functions in this engine are:
 * `genericOpacityTween()` - tweens the opacity of an object
 * `batchGenericOpacityTween()` - tweens the opacity of multiple objects
 * `playSFX()` - plays a specified sound effect (from the sfx folder)
+* `playCry()` - plays a specified sound effect (from the cries folder)
 * `renderImg()` - renders an image
 * `renderMaskImg()` - renders a frame with an image inside - useful for "masking"
 * `renderImgInBounds()` - renders an image within a certain rectangle - sprite sheets
@@ -38,6 +39,8 @@ The functions in this engine are:
 * `drawScrollingText()` - draws text that has a time delay between rendering each letter
 * `createMenuBox()` - creates a menu box with a specific text box image
 * `dialogueBox()` - creates a dialogue box with text which wipes all inputs and focuses on the txtbox
+* `dialogueBoxNoInp()` - creates a dialogue box which doesn't allow any inputs, still clears inputs though.
+* `dialogueBoxWPrewrittenText()` - creates a dialogue box which has text that is instantly written. Eats inputs.
 
 ## Saving Engine
 This engine as of now only supports pulling from save data, save data of which doesn't exist yet. I've tested it by adding some dummy save data and it works, but as of now it is resorting to default values. There are only 2 functions, and both are used in the code.
